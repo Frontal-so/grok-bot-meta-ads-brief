@@ -1,0 +1,9 @@
+{
+  "name": "snapshot-malformed",
+  "why": "meta_exported_at with a space in place of the T (pack rule: refuse)",
+  "data": [
+    "snapshot.csv"
+  ],
+  "settings": {},
+  "build": {}
+}

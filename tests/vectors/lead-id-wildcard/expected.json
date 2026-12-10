@@ -1,0 +1,7 @@
+{
+ "engine": "goes on (no such rule in the engine); a pack rule refuses",
+ "cells": [
+  ["SHEET STATUS","REFUSE","text"],
+  ["first refusing check","crm rows: lead ID and stage present, IDs as text, no | or odd spaces in a stage, no * ? ~ in an ID","text"]
+ ]
+}

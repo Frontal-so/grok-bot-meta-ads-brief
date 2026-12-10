@@ -1,0 +1,9 @@
+{
+  "name": "conflicting-rows",
+  "why": "two different rows for one campaign and day",
+  "data": [
+    "meta.csv"
+  ],
+  "settings": {},
+  "build": {}
+}

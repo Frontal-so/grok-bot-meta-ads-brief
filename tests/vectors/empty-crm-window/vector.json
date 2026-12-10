@@ -1,0 +1,9 @@
+{
+  "name": "empty-crm-window",
+  "why": "every CRM lead created the day before the window starts",
+  "data": [
+    "crm.csv"
+  ],
+  "settings": {},
+  "build": {}
+}

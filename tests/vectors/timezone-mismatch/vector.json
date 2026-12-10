@@ -1,0 +1,9 @@
+{
+  "name": "timezone-mismatch",
+  "why": "one ads row in Europe/Madrid",
+  "data": [
+    "meta.csv"
+  ],
+  "settings": {},
+  "build": {}
+}

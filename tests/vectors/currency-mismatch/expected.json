@@ -1,0 +1,6 @@
+{
+ "engine": "refuses: Ad currency mismatch: EUR is not USD",
+ "cells": [
+  ["SHEET STATUS","REFUSE","text"]
+ ]
+}

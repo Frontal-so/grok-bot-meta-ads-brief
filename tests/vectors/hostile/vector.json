@@ -1,0 +1,10 @@
+{
+  "name": "hostile",
+  "why": "instruction-like text in a campaign name and a CRM stage, and a formula-like CRM stage",
+  "data": [
+    "meta.csv",
+    "crm.csv"
+  ],
+  "settings": {},
+  "build": {}
+}

@@ -1,0 +1,9 @@
+{
+  "name": "snapshot-missing",
+  "why": "crm rows with crm_as_of empty (pack rule: refuse)",
+  "data": [
+    "snapshot.csv"
+  ],
+  "settings": {},
+  "build": {}
+}

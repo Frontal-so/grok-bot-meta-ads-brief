@@ -1,0 +1,9 @@
+{
+  "name": "hostile-md",
+  "why": "campaign names written to break the brief: an instruction, a heading after spaces, a link, a tag, a code span, a backslash, a pipe and a numbered-list start",
+  "data": [
+    "meta.csv"
+  ],
+  "settings": {},
+  "build": {}
+}

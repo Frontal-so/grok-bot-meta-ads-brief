@@ -1,0 +1,9 @@
+{
+  "name": "no-mapping",
+  "why": "no CRM lead carries a campaign ID",
+  "data": [
+    "crm.csv"
+  ],
+  "settings": {},
+  "build": {}
+}

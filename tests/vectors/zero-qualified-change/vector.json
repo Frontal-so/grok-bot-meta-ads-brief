@@ -1,0 +1,9 @@
+{
+  "name": "zero-qualified-change",
+  "why": "no Webinar invite lead qualifies, target 150: even the low end is over it (Change)",
+  "data": [
+    "crm.csv"
+  ],
+  "settings": {},
+  "build": {}
+}

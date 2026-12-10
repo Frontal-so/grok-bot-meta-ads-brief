@@ -1,0 +1,11 @@
+{
+  "name": "zero-qualified-watch",
+  "why": "no Webinar invite lead qualifies, target 400: the range spans it (Watch, settle by spend)",
+  "data": [
+    "crm.csv"
+  ],
+  "settings": {
+    "targetCostPerQualified": 400
+  },
+  "build": {}
+}

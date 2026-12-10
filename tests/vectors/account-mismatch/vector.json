@@ -1,0 +1,9 @@
+{
+  "name": "account-mismatch",
+  "why": "one ads row from another ad account",
+  "data": [
+    "meta.csv"
+  ],
+  "settings": {},
+  "build": {}
+}

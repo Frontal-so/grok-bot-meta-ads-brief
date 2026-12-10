@@ -1,0 +1,9 @@
+{
+  "name": "crm-header-only",
+  "why": "the crm tab holds the header row only and crm_as_of is filled: a CRM export with no leads (the engine run with an empty CRM import)",
+  "data": [
+    "crm.csv"
+  ],
+  "settings": {},
+  "build": {}
+}

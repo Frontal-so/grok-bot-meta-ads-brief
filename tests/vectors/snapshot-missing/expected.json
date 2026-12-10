@@ -1,0 +1,7 @@
+{
+ "engine": "goes on (no such rule in the engine); a pack rule refuses",
+ "cells": [
+  ["SHEET STATUS","REFUSE","text"],
+  ["first refusing check","crm_as_of a real day (empty only with no crm rows)","text"]
+ ]
+}

@@ -1,0 +1,168 @@
+{
+  "about": "The oracle for the demo: the analysis the sister engine (Meta Ads Operating System) gives for the demo files listed under sources, from its own command line. Every number is the engine's raw output; only analysis.generatedAt is normalised (set to null), because the engine stamps the time it ran. npm run check recomputes each source hash and compares the workbook's formulas with these numbers.",
+  "engine": {
+    "repository": "https://github.com/Frontal-so/meta-ads-operating-system",
+    "version": "0.1.0",
+    "files": {
+      "bin/meta.js": "6aa185b11203beafe1269d1de4de825a4163c6af21ed213587d7ca68e15222ba",
+      "src/core.js": "edc544fe39ecfa02932ff455f8f1740924058047943fb8a97420d2960ec2acd0",
+      "src/integrations.js": "36de19090e4c8a1d854544b6050a701787f1a2024198d5e19f1471277b202d8e",
+      "src/output.js": "9b4c0b3eff456620255b91cea40fd18ca3a9e36904c30fa10497ed84bd2d0f5e",
+      "src/demo.js": "3bc6e8bd7a113f083ea1fae464c40387ac2e7f4b6652cbaff129de127d252540"
+    }
+  },
+  "commands": [
+    "node bin/meta.js demo --workspace <new empty folder>",
+    "node bin/meta.js import --type ads --file <this repo>/demo/meta.csv --workspace <same folder>",
+    "node bin/meta.js import --type crm --file <this repo>/demo/crm.csv --as-of 2026-11-29 --workspace <same folder>",
+    "node bin/meta.js analyze --workspace <same folder>"
+  ],
+  "profile": {
+    "company": "Example Ops (demo)",
+    "accountId": "act_000000000",
+    "currency": "USD",
+    "timezone": "UTC",
+    "qualifiedStages": [
+      "qualified",
+      "meeting",
+      "opportunity",
+      "won"
+    ],
+    "rules": {
+      "targetCostPerQualified": 150,
+      "confidence": 0.8,
+      "conversionLagDays": 14,
+      "minCrmMatchRate": 0.8,
+      "minCrmToMetaRate": 0.8
+    },
+    "analysisFrom": null,
+    "analysisTo": null
+  },
+  "sources": {
+    "demo/meta.csv": "c2f026ab791d87f5801db3ef381c3bbeec71323954319a45ab80d0377480a2c0",
+    "demo/crm.csv": "37397e09999e9a2429b5071f79cca18219fbbae77c24759d2706ddd7f311f1f6",
+    "demo/snapshot.csv": "de2e8c4c9b0424811253a02d27c79bedb7c09ce78461abf848ee31e952d10c2c",
+    "demo/demo-profile.md": "876043d7fce6ea9ec48e73b984b195cd4724e8ad81d579683d5f3fd6a655a43f",
+    "demo/demo-sheet.xlsx": "ab64e9603c1f1ede1e22c560237a816003e2a7a6ecb01a1003ff7cebc0fa06f5"
+  },
+  "analysis": {
+    "generatedAt": null,
+    "company": "Example Ops (demo)",
+    "accountId": "act_000000000",
+    "currency": "USD",
+    "timezone": "UTC",
+    "from": "2026-10-05",
+    "to": "2026-11-15",
+    "totalSpend": 2940,
+    "crmAvailable": true,
+    "coverage": {
+      "metaLeads": 162,
+      "crmRows": 161,
+      "crmMatched": 158,
+      "crmUnmatched": 3,
+      "matchRate": 0.9813664596273292,
+      "crmToMetaRate": 0.9753086419753086
+    },
+    "freshness": {
+      "latestAdDate": "2026-11-29",
+      "latestCrmDate": "2026-11-29",
+      "asOf": "2026-11-29",
+      "asOfSource": "export",
+      "maturedThrough": "2026-11-15",
+      "windowEnd": "matured",
+      "windowDays": 42,
+      "youngLeads": 0,
+      "conversionLagDays": 14,
+      "observedLag": null
+    },
+    "rules": {
+      "targetCostPerQualified": 150,
+      "confidence": 0.8,
+      "conversionLagDays": 14,
+      "minCrmMatchRate": 0.8,
+      "minCrmToMetaRate": 0.8
+    },
+    "findings": [
+      "Checklist download has the cheapest leads (USD 10.00 per lead) but costs USD 525.00 per qualified lead. Workflow review costs USD 35.00 per lead and USD 84.00 per qualified lead.",
+      "Leads created after 2026-11-15 are left out: they are younger than 14 days and may not have been worked yet. Pass --to to include them."
+    ],
+    "attribution": "Campaign joins use explicit campaign IDs. CRM leads are those created in the window; a lead counts as qualified if it carries a qualified_date or sits in a qualified stage now. This is a cohort comparison: it is not causal attribution and it does not reproduce Meta attribution windows.",
+    "campaigns": [
+      {
+        "id": "checklist-download",
+        "name": "Checklist download",
+        "spend": 1050,
+        "leads": 105,
+        "impressions": 105000,
+        "clicks": 2100,
+        "crmLeads": 101,
+        "qualified": 2,
+        "meetings": 1,
+        "opportunities": 0,
+        "cpl": 10,
+        "ctr": 0.02,
+        "crmToMetaRate": 0.9619047619047619,
+        "qualifiedRate": 0.019801980198019802,
+        "costPerQualified": 525,
+        "costRange": {
+          "low": 197.28237560259427,
+          "high": 1974.3833783520076
+        },
+        "costPerMeeting": 1050,
+        "costPerOpportunity": null,
+        "call": "Change",
+        "next": "Even the low end of the range is over the USD 150 target. If the next review agrees, change the offer, form or audience, or pause it."
+      },
+      {
+        "id": "workflow-review",
+        "name": "Workflow review",
+        "spend": 1260,
+        "leads": 36,
+        "impressions": 126000,
+        "clicks": 2520,
+        "crmLeads": 36,
+        "qualified": 15,
+        "meetings": 6,
+        "opportunities": 2,
+        "cpl": 35,
+        "ctr": 0.02,
+        "crmToMetaRate": 1,
+        "qualifiedRate": 0.4166666666666667,
+        "costPerQualified": 84,
+        "costRange": {
+          "low": 59.17612034872579,
+          "high": 122.33464239084479
+        },
+        "costPerMeeting": 210,
+        "costPerOpportunity": 630,
+        "call": "Keep",
+        "next": "The whole range is at or under the USD 150 target. Keep it; change one thing at a time."
+      },
+      {
+        "id": "webinar-invite",
+        "name": "Webinar invite",
+        "spend": 630,
+        "leads": 21,
+        "impressions": 63000,
+        "clicks": 1260,
+        "crmLeads": 21,
+        "qualified": 4,
+        "meetings": 1,
+        "opportunities": 0,
+        "cpl": 30,
+        "ctr": 0.02,
+        "crmToMetaRate": 1,
+        "qualifiedRate": 0.19047619047619047,
+        "costPerQualified": 157.5,
+        "costRange": {
+          "low": 78.81315311805481,
+          "high": 361.0792011935873
+        },
+        "costPerMeeting": 630,
+        "costPerOpportunity": null,
+        "call": "Watch",
+        "next": "The range spans the USD 150 target (over target so far). It sits close to the target: at this rate it would take more than 20 times the current volume to tell. Keep it running unchanged."
+      }
+    ]
+  }
+}

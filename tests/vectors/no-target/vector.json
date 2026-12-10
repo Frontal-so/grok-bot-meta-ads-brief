@@ -1,0 +1,9 @@
+{
+  "name": "no-target",
+  "why": "no targetCostPerQualified",
+  "data": [],
+  "settings": {
+    "targetCostPerQualified": null
+  },
+  "build": {}
+}

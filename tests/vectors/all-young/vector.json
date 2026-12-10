@@ -1,0 +1,9 @@
+{
+  "name": "all-young",
+  "why": "conversionLagDays 60: every lead is younger than the lag",
+  "data": [],
+  "settings": {
+    "conversionLagDays": 60
+  },
+  "build": {}
+}

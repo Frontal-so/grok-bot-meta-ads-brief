@@ -1,0 +1,9 @@
+{
+  "name": "low-crm-to-meta-one",
+  "why": "half the Workflow review leads never reach the CRM",
+  "data": [
+    "crm.csv"
+  ],
+  "settings": {},
+  "build": {}
+}

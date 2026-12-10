@@ -1,0 +1,9 @@
+{
+  "name": "low-match-rate",
+  "why": "every third CRM lead loses its campaign ID: match rate under 80%",
+  "data": [
+    "crm.csv"
+  ],
+  "settings": {},
+  "build": {}
+}

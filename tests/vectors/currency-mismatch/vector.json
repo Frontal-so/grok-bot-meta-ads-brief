@@ -1,0 +1,9 @@
+{
+  "name": "currency-mismatch",
+  "why": "one ads row in EUR",
+  "data": [
+    "meta.csv"
+  ],
+  "settings": {},
+  "build": {}
+}

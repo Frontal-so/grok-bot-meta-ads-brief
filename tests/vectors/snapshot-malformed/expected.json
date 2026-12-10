@@ -1,0 +1,7 @@
+{
+ "engine": "goes on (no such rule in the engine); a pack rule refuses",
+ "cells": [
+  ["SHEET STATUS","REFUSE","text"],
+  ["first refusing check","meta_exported_at is YYYY-MM-DDTHH:MM:SS, local time, no offset","text"]
+ ]
+}

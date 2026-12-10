@@ -1,0 +1,9 @@
+{
+  "name": "lead-id-wildcard",
+  "why": "a lead ID ending in * where the others end in a number (spreadsheet MATCH reads * as a wildcard, so it would match another lead and refuse as a duplicate; the engine keys leads exactly; pack rule: refuse * ? ~ in an ID)",
+  "data": [
+    "crm.csv"
+  ],
+  "settings": {},
+  "build": {}
+}

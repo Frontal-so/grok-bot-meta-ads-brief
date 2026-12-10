@@ -1,0 +1,9 @@
+{
+  "name": "qualified-after-as-of",
+  "why": "one qualified_date after crm_as_of",
+  "data": [
+    "crm.csv"
+  ],
+  "settings": {},
+  "build": {}
+}

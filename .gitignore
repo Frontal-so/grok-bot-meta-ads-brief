@@ -1,0 +1,31 @@
+# Your data never belongs in this repository: no exports, no downloaded Sheets, no filled profile.
+# Keep them outside this folder: npm run check fails on any file that is not on its list.
+
+# Exports and spreadsheets. Only the demo and the test cases are tracked.
+*.csv
+*.tsv
+*.xlsx
+*.xlsm
+*.xls
+*.ods
+*.numbers
+!demo/meta.csv
+!demo/crm.csv
+!demo/snapshot.csv
+!demo/demo-sheet.xlsx
+!tests/vectors/*/*.csv
+
+# Filled profiles. Only the template and the demo profile are tracked.
+*profile*
+!setup/account-profile.template.md
+!demo/demo-profile.md
+
+# Secrets and local clutter.
+.env
+.env.*
+*.pem
+*.key
+node_modules/
+*.log
+.DS_Store
+Thumbs.db

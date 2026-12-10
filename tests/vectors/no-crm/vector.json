@@ -1,0 +1,10 @@
+{
+  "name": "no-crm",
+  "why": "the crm tab holds the header row only and crm_as_of is empty: no CRM export (the engine run without a CRM import)",
+  "data": [
+    "crm.csv",
+    "snapshot.csv"
+  ],
+  "settings": {},
+  "build": {}
+}

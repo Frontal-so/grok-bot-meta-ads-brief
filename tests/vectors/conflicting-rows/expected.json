@@ -1,0 +1,6 @@
+{
+ "engine": "refuses: Conflicting campaign/day rows; aggregate breakdowns before import",
+ "cells": [
+  ["SHEET STATUS","REFUSE","text"]
+ ]
+}

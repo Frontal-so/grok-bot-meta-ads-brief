@@ -1,0 +1,6 @@
+{
+ "engine": "refuses: Ad timezone mismatch: Europe/Madrid is not UTC",
+ "cells": [
+  ["SHEET STATUS","REFUSE","text"]
+ ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "grok-bot-meta-ads-brief",
+  "version": "0.1.0",
+  "description": "A Google Sheet of Meta campaign results and CRM stages, read by Grok Bot into a read-only weekday brief judged on cost per qualified lead.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node scripts/check-pack.mjs"
+  }
+}
